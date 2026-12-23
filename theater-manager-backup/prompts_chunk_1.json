@@ -112,10 +112,11 @@
     "content": "请暂停角色扮演，禁止生成正文和其他内容，根据{{char}}和{{user}}的人设与剧情，生成一个番外：\n\n{{char}}和{{user}}在日常生活时都发生过哪些趣事呢？\n请用{{char}}顺手写的备忘录的形式，利用html/css/SVG展示出{{char}}和{{user}}在生活时的趣事。\n至少30件。时间跨度不等。\n\n全部采用适配移动端的布局，使用auto表示高度，禁止使用<a>标签。\n每个页面都是完整可用的html/css/SVG，前后使用三个反引号包裹",
     "category": [],
     "favorite": false,
-    "useCount": 0,
+    "useCount": 1,
     "createdAt": 1773246143638,
     "updatedAt": 1773246143638,
-    "sortOrder": 9
+    "sortOrder": 9,
+    "lastUsed": 1798068354835
   },
   {
     "id": "mmm903x9pocr17flb7",
